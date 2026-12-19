@@ -1,0 +1,6 @@
+﻿FILE                                confid    falcon    accoun       ssn      555-
+IMG_0458.jpg                             -         -         -         -         -
+Project_Falcon_Confidential.docx         1         7         0         0         0
+archive_2026.zip                         -         -         -         -         -
+customer_accounts_2026.csv               0         0         1         1        50
+usb_activity.log                         0         0         2         0         0

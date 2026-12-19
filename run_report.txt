@@ -1,0 +1,6 @@
+﻿== NW-2026-014
+5 files hashed, 3 with keyword hits, 15 timeline events, integrity verified
+elapsed 0.21 s
+json: reports\NW-2026-014_report.json
+html: reports\NW-2026-014_report.html
+integrity: all hashes unchanged

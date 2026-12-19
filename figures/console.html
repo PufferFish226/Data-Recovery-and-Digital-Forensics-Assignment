@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#ffffff;}
+.win{width:1280px;background:#0b0f14;border:1px solid #30363d;font-family:Consolas,monospace;color:#c9d1d9;margin:16px}
+.bar{display:flex;align-items:center;gap:8px;background:#161b22;padding:9px 14px;border-bottom:1px solid #30363d}
+.dot{width:11px;height:11px;border-radius:50%}
+.t{margin-left:8px;color:#8b949e;font-size:14px}
+.cmd{color:#7ee787;font-size:14px;padding:9px 16px 2px}
+pre{margin:0;padding:2px 16px 10px;font-size:13.5px;line-height:1.4;white-space:pre}
+</style></head><body><div class="win"><div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="t">DFTool 0.2 — five commands against the demo exhibit</span></div><div class="cmd">C:\DF&gt; python dftool.py hash demo</div><pre>﻿FILE                                  MD5                               SHA-256
+IMG_0458.jpg                          26f69f4b3173e7c4f11683fb60e066d9  93ea1f1464e62b3ed1c1cb8840a6c251d8368784ee78863306d8fd2e0b125a17
+Project_Falcon_Confidential.docx      18328a1ca5204123cfb79d831d715041  568a2b1e910e4fcecfb6757b33921509e0e64bf51e1cc3a07754d168c56498b9
+archive_2026.zip                      0c8d862991fb7fff80dca90feecd53d7  9272befe33050042683e8479dff311e92a19e4bc3271fb77d616d14162d94f39
+customer_accounts_2026.csv            7767dede7d2b04705dc89e95e9347545  052860fb56f29e945a3cc2d7b1d339dec739a2da7e1007d8707590d0fb037dd1
+usb_activity.log                      9b7624678253a503afe684605256342f  398c83c9b47ffce875acc264eddbb616e87902254d3ff8a454f07da2a5b4f6f3</pre><div class="cmd">C:\DF&gt; python dftool.py search demo</div><pre>﻿FILE                                    confidenti      falcon     account         ssn        555-
+IMG_0458.jpg                                     -           -           -           -           -
+Project_Falcon_Confidential.docx                 1           7           0           0           0
+archive_2026.zip                                 -           -           -           -           -
+customer_accounts_2026.csv                       0           0           1           1          50
+usb_activity.log                                 0           0           2           0           0</pre><div class="cmd">C:\DF&gt; python dftool.py timeline demo</div><pre>﻿TIME (UTC)            ACTION    FILE
+2026-12-03 08:02:00   modified  customer_accounts_2026.csv
+2026-12-03 08:05:00   modified  Project_Falcon_Confidential.docx
+2026-12-03 09:20:00   modified  IMG_0458.jpg
+2026-12-04 01:06:00   modified  archive_2026.zip
+2026-12-04 01:18:00   modified  usb_activity.log
+2026-12-07 08:30:23   created   archive_2026.zip
+2026-12-07 08:30:23   created   customer_accounts_2026.csv
+2026-12-07 08:30:23   created   IMG_0458.jpg
+2026-12-07 08:30:23   created   Project_Falcon_Confidential.docx
+2026-12-07 08:30:23   created   usb_activity.log
+2026-12-07 08:30:37   accessed  archive_2026.zip
+2026-12-07 08:30:37   accessed  IMG_0458.jpg
+2026-12-07 08:30:38   accessed  Project_Falcon_Confidential.docx
+2026-12-07 08:30:38   accessed  customer_accounts_2026.csv
+2026-12-07 08:30:38   accessed  usb_activity.log
+
+15 events, window 2026-12-03 08:02:00 .. 2026-12-07 08:30:38</pre><div class="cmd">C:\DF&gt; python dftool.py report demo --case NW-2026-014</div><pre>﻿== NW-2026-014
+5 files hashed, 3 with keyword hits, 15 timeline events, integrity verified
+elapsed 0.18 s
+json: reports\NW-2026-014_report.json
+html: reports\NW-2026-014_report.html
+integrity: all hashes unchanged</pre></div></body></html>

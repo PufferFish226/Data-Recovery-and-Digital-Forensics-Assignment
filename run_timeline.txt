@@ -1,0 +1,18 @@
+﻿TIME (UTC)            ACTION    FILE
+2026-12-03 08:02:00   modified  customer_accounts_2026.csv
+2026-12-03 08:05:00   modified  Project_Falcon_Confidential.docx
+2026-12-03 09:20:00   modified  IMG_0458.jpg
+2026-12-04 01:06:00   modified  archive_2026.zip
+2026-12-04 01:18:00   modified  usb_activity.log
+2026-12-07 08:30:23   created   archive_2026.zip
+2026-12-07 08:30:23   created   customer_accounts_2026.csv
+2026-12-07 08:30:23   created   IMG_0458.jpg
+2026-12-07 08:30:23   created   Project_Falcon_Confidential.docx
+2026-12-07 08:30:23   created   usb_activity.log
+2026-12-07 09:36:35   accessed  IMG_0458.jpg
+2026-12-07 09:36:35   accessed  archive_2026.zip
+2026-12-07 09:36:36   accessed  Project_Falcon_Confidential.docx
+2026-12-07 09:36:36   accessed  customer_accounts_2026.csv
+2026-12-07 09:36:36   accessed  usb_activity.log
+
+15 events, window 2026-12-03 08:02:00 .. 2026-12-07 09:36:36
